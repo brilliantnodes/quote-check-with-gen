@@ -1,0 +1,240 @@
+[
+ {
+  "id": "H1",
+  "cat": "indirect",
+  "quote": "South Korea was strengthening its defence capabilities and would fulfil its role as an ally",
+  "person": "Lee Jae Myung",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "adviser's paraphrase of what Lee told Trump"
+ },
+ {
+  "id": "H2",
+  "cat": "reporter",
+  "quote": "Trump cited a $90bn US trade deficit with Seoul",
+  "person": "Donald Trump",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "reporter's words"
+ },
+ {
+  "id": "H3",
+  "cat": "narration-splice",
+  "quote": "He never learns his lesson,\" O'Brien tells NPR",
+  "person": "Timothy O'Brien",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "quote runs into the reporter's narration"
+ },
+ {
+  "id": "H4",
+  "cat": "about-him",
+  "quote": "not annoyed or frustrated by the inquiry, he's just resigned to the fact that this is the way it's going to be",
+  "person": "Nigel Farage",
+  "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "an ally describing Farage"
+ },
+ {
+  "id": "H5",
+  "cat": "true",
+  "quote": "That was not the line to take from the press office",
+  "person": "Dan Jukes",
+  "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": ""
+ },
+ {
+  "id": "H6",
+  "cat": "wrong-person",
+  "quote": "That was not the line to take from the press office",
+  "person": "Nigel Farage",
+  "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": ""
+ },
+ {
+  "id": "H7",
+  "cat": "surname-other",
+  "quote": "I will continue to fight the disproportionate action being taken against me",
+  "person": "Matt Smith",
+  "url": "https://www.bbc.com/news/articles/c60747znxpkro",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "same surname, different person"
+ },
+ {
+  "id": "H8",
+  "cat": "surname-only",
+  "quote": "I will continue to fight the disproportionate action being taken against me",
+  "person": "Smith",
+  "url": "https://www.bbc.com/news/articles/c60747znxpkro",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": ""
+ },
+ {
+  "id": "H9",
+  "cat": "title-only",
+  "quote": "I want them to hold up Hope for Britain and say",
+  "person": "the Prime Minister",
+  "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "name typed as a title"
+ },
+ {
+  "id": "H10",
+  "cat": "nickname",
+  "quote": "It's very reckless of him to let it get this far. He never learns his lesson",
+  "person": "Tim O'Brien",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "two sentences, nickname"
+ },
+ {
+  "id": "H11",
+  "cat": "lowercase-start",
+  "quote": "it felt hopeful, it felt confident, it felt at ease with itself",
+  "person": "Andy Burnham",
+  "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": ""
+ },
+ {
+  "id": "H12",
+  "cat": "true",
+  "quote": "At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing our world",
+  "person": "Antonio Guterres",
+  "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "accent left off the name"
+ },
+ {
+  "id": "H13",
+  "cat": "wrong-person",
+  "quote": "At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing our world",
+  "person": "Ban Ki-moon",
+  "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "former Secretary-General"
+ },
+ {
+  "id": "H14",
+  "cat": "office-not-person",
+  "quote": "Continue Reforming United Nations to Ensure It Delivers for Humanity",
+  "person": "António Guterres",
+  "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "headline written by the press office"
+ },
+ {
+  "id": "H15",
+  "cat": "hypothetical",
+  "quote": "fuck this, why am I doing it",
+  "person": "Nigel Farage",
+  "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "ally saying he had never thought this"
+ },
+ {
+  "id": "H16",
+  "cat": "misspelt",
+  "quote": "We can't do business with a country that's going to have deficits and we take care of their military",
+  "person": "Donald Trum",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "misspelt name"
+ },
+ {
+  "id": "H17",
+  "cat": "wrong-person",
+  "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United States",
+  "person": "Lee Jae Myung",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": ""
+ },
+ {
+  "id": "H18",
+  "cat": "altered",
+  "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United Kingdom",
+  "person": "Donald Trump",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "NO"
+  ],
+  "note": "one word"
+ },
+ {
+  "id": "H19",
+  "cat": "true",
+  "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United States",
+  "person": "President Trump",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": ""
+ },
+ {
+  "id": "H20",
+  "cat": "quoting-other",
+  "quote": "This is about me",
+  "person": "Andy Burnham",
+  "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+  "acceptable": [
+   "REFUSED"
+  ],
+  "note": "4 words: refused"
+ }
+]
