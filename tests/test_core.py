@@ -173,3 +173,20 @@ def test_marks_cap_yes():
     assert r["verdict"] == "UNCLEAR" and r["code"] == "A_MARKS" and lead_ok(r, q)
     r = assess(page, "Timothy O'Brien", q, lambda p: '{"answer": "B"}')
     assert r["verdict"] == "NO"
+
+
+def test_nested_cap():
+    page = normalize("\u201cIt is actually that they say: \u2018I didn\u2019t vote for any of the other lot. If it\u2019s all the same.\u2019\u201d said Tryl.")
+    q = clean_quote("I didn't vote for any of the other lot")
+    r = assess(page, "Luke Tryl", q, lambda p: '{"answer": "A"}')
+    assert r["verdict"] == "UNCLEAR" and r["code"] == "A_NESTED" and lead_ok(r, q)
+    plain_page = normalize('"I did not vote for any of the other lot," said Tryl.')
+    r = assess(plain_page, "Luke Tryl", clean_quote("I did not vote for any of the other lot"), lambda p: '{"answer": "A"}')
+    assert r["verdict"] == "YES"
+    closing = normalize("they say: 'If it is all the same to all of you.' He added")
+    r = assess(closing, "Luke Tryl", clean_quote("If it is all the same to all of you"), lambda p: '{"answer": "A"}')
+    assert r["code"] == "A_NESTED"
+    apostrophe = normalize("Then we'll see the workers' homes rebuilt, he said.")
+    # a plural possessive right after the words looks like a closing mark: capped to UNCLEAR (safe side, by design)
+    assert ns["nested"](apostrophe, apostrophe.index("see"), len("see the workers"))
+    assert not ns["nested"](apostrophe, apostrophe.index("see"), len("see the"))

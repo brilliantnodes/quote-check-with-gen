@@ -13,8 +13,9 @@ It answers one narrow question. It does not say whether a statement is true, or 
   2. Code fetches the page and looks for the quote, letter for letter (punctuation included; only the first letter's
      case may differ; quote marks, dashes, spaces and invisible characters are made uniform first). The match must
      start and end at a word edge, so "3%" never matches "13%". Not there: NO, and no model is asked.
-  3. Only when the words are there, each validator's model answers one fixed question with one letter (A on a quote
-     that has quotation marks inside becomes UNCLEAR by code: it may run into the reporter's words):
+  3. Only when the words are there, each validator's model answers one fixed question with one letter (A becomes
+     UNCLEAR by code when the quote has quotation marks inside, since it may run into the reporter's words, or when
+     on the page it sits inside single quotation marks, since it may be a quote inside a quote):
        A  the page shows the person saying these words as their own                -> YES
        B  the page shows someone else saying them                                   -> NO
        C  the person quotes someone else, denies them, or the page disputes the quote -> NO
@@ -32,7 +33,7 @@ import json
 import re
 import unicodedata
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 DEFAULT_SOURCES = (
     "www.bbc.com", "www.bbc.co.uk", "www.theguardian.com", "www.npr.org", "www.whitehouse.gov", "www.gov.uk",
     "press.un.org", "www.aljazeera.com", "www.france24.com", "www.dw.com", "www.cbsnews.com", "www.pbs.org",
@@ -40,7 +41,7 @@ DEFAULT_SOURCES = (
 MIN_WORDS, MAX_WORDS, MAX_QUOTE_CHARS = 5, 60, 400
 MAX_PASSAGES, BEFORE, AFTER, KEEP = 5, 600, 400, 300
 TOP_CHARS = 800
-VERDICT_OF = {"A": "YES", "B": "NO", "C": "NO", "D": "UNCLEAR", "A_MARKS": "UNCLEAR"}
+VERDICT_OF = {"A": "YES", "B": "NO", "C": "NO", "D": "UNCLEAR", "A_MARKS": "UNCLEAR", "A_NESTED": "UNCLEAR"}
 REASON_OF = {
     "A": "The page shows this person saying these words as their own.",
     "B": "The page shows someone else saying these words.",
@@ -48,6 +49,8 @@ REASON_OF = {
     "D": "The words are on the page, but it is not clear that this person said them.",
     "A_MARKS": "The words include quotation marks, so they may run past where this person's quote starts or ends. "
                "The reviewer decides.",
+    "A_NESTED": "On the page these words sit inside single quotation marks within a longer quote, so this person may "
+                "be quoting someone else. The reviewer decides.",
     "NOT_ON_PAGE": "These exact words (letter for letter) are not on this page.",
     "UNREADABLE": "The page could not be read. Nothing was decided.",
     "NO_ANSWER": "The model gave no usable answer, so this counts as not clear.",
@@ -159,6 +162,16 @@ def has_marks(q: str) -> bool:
     return False
 
 
+def nested(page: str, start: int, n: int) -> bool:
+    """On the page, the words open or close with a single quotation mark (not an apostrophe): they are probably a
+    quote inside a quote, which the person may only be repeating."""
+    before = start > 0 and page[start - 1] == "'" and (start < 2 or not page[start - 2].isalnum())
+    e = start + n
+    after = e < len(page) and page[e] == "'" and (e + 1 >= len(page) or not page[e + 1].isalnum())
+    after = after or (e + 1 < len(page) and page[e] in ".,?!;:" and page[e + 1] == "'")
+    return before or after
+
+
 def passages(page: str, starts: list, qlen: int) -> list:
     """Windows around the first MAX_PASSAGES matches, merged where they overlap."""
     wins = []
@@ -250,6 +263,8 @@ def assess(page_raw, person: str, q: str, ask) -> dict:
         code = "NO_ANSWER"
     if code == "A" and has_marks(q):
         code = "A_MARKS"  # code caps it: a quote with quotation marks in it is never a YES on its own
+    elif code == "A" and any(nested(page, s, len(q)) for s in starts):
+        code = "A_NESTED"  # code caps it: a quote inside a quote is never a YES on its own
     return {"verdict": verdict_of(code), "code": code, "passage": keep_passage(page, starts[0], len(q)), "hash": h,
             "found": len(starts)}
 

@@ -1,5 +1,5 @@
 // The live Quote Check contract on GenLayer Studio, and the explorer.
-export const ADDRESS_DEFAULT = "0x86aA76Dac1104149E23C613d533bA1E98a3EeA6e";
+export const ADDRESS_DEFAULT = "0x8008D0045a32e3BaD9Cd8B927b07a969e2A5Ac11";
 export const EXPLORER = "https://explorer-studio.genlayer.com";
 export const REPO = "https://github.com/brilliantnodes/quote-check-with-gen";
 export const SOURCES = ["www.bbc.com", "www.bbc.co.uk", "www.theguardian.com", "www.npr.org", "www.whitehouse.gov", "www.gov.uk", "press.un.org", "www.aljazeera.com", "www.france24.com", "www.dw.com", "www.cbsnews.com", "www.pbs.org"];
