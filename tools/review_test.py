@@ -13,4 +13,4 @@ for who, cid, ans in (("owner", unclear_id, answer), ("reviewer", other_id, answ
     S.log(json.dumps(row)[:300]); out.append(row)
 out.append({"record_after": json.loads(S.view(addr, "get_check", [unclear_id]))})
 print(json.dumps(out[-1])[:800])
-json.dump(out, open("/home/user/quote-check/eval/run-review-attack2.json", "w"), indent=1, default=str)
+json.dump(out, open("/home/user/quote-check/eval/run-review-attack3.json", "w"), indent=1, default=str)

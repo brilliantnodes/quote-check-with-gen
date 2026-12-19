@@ -1,0 +1,51 @@
+[
+ {
+  "who": "owner",
+  "check": "QC-000038",
+  "tx": "0xe02e4496cc4eb53890f2cdca2d4719869d40177e81ef7dd91b282ea194b42fb1",
+  "status": "ACCEPTED",
+  "execution": "ERROR",
+  "result": "only the named reviewer can answer"
+ },
+ {
+  "who": "reviewer",
+  "check": "QC-000001",
+  "tx": "0x77b60a1462360d3085a797cf2fc95254ef5b88d1339f4c359dfec3de6ed50a55",
+  "status": "ACCEPTED",
+  "execution": "ERROR",
+  "result": "this check is not waiting for a reviewer"
+ },
+ {
+  "who": "reviewer",
+  "check": "QC-000038",
+  "tx": "0x85a8ed565f26e45528860d733738299f18a86d0893cc8fc46ce5bc6195035e0b",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": null
+ },
+ {
+  "record_after": {
+   "id": "QC-000038",
+   "quote": "Trump cited a $90bn US trade deficit with Seoul",
+   "person": "Donald Trump",
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+   "site": "www.aljazeera.com",
+   "by": "0x7a6435e04e81f60e3b189aaeb61f78e250562f8a",
+   "at": "2026-12-19T20:16:16.786847Z",
+   "verdict": "UNCLEAR",
+   "code": "D",
+   "reason": "The words are on the page, but it is not clear that this person said them.",
+   "passage": "n Friday. RECOMMENDED STORIES list of 3 items list 1 of 3 N Korea fires multiple missiles, denies US claims on Binance hack list 2 of 3 South Korea plans to expand anti-piracy operations closer to Hormuz Strait list 3 of 3 US, South Korea agree to resume nuclear submarine and fuel talks end of list Trump cited a $90bn US trade deficit with Seoul. \"Over the years, they ended up getting essentially free military and massive deficits for the United States. So we have to get that straight,\" the US president said. \"We can't do business with a country that's going to have deficits and we take care of their military ... Hopefully we can work some",
+   "page_hash": "a5f4d2e447dd752a5b8b9f84e6ad4c0e1fb6574f78afc80199173571d3db630c",
+   "times_found": 1,
+   "review": {
+    "status": "ANSWERED",
+    "reviewer": "Brilliant Nodes review desk",
+    "answer": "NO",
+    "note": "These are the reporter's words about what Trump cited, not a quote of Trump.",
+    "at": "2026-12-19T20:24:50.262848Z"
+   },
+   "version": "0.3.0"
+  }
+ }
+]
