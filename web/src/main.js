@@ -169,7 +169,7 @@ $("btn-check").addEventListener("click", async () => {
 const VERDICT = {
   YES: ["yes", "YES", "This page shows this person saying these exact words."],
   NO: ["no", "NO", null],
-  UNCLEAR: ["unclear", "UNCLEAR", "Not clear from this page. Sent to the named reviewer."],
+  UNCLEAR: ["unclear", "UNCLEAR", null],
   UNREADABLE: ["unclear", "COULD NOT READ", "The page could not be read, so nothing was decided."],
 };
 function highlighted(passage, quote) {

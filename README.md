@@ -5,7 +5,7 @@ Quote Check tells you whether **that page shows that person saying those exact w
 check it on their own and must agree, and the answer is kept on a public record.
 
 Try it: https://brilliantnodes.github.io/quote-check-with-gen/ · Contract on GenLayer Studio:
-`0x259e39eAbd7340216AE4EF0eE937297aB78eBE80` · Brilliant Nodes, December 2026. Test GEN only.
+`0x86aA76Dac1104149E23C613d533bA1E98a3EeA6e` · Brilliant Nodes, December 2026. Test GEN only.
 
 ## What it answers, and what it does not
 

@@ -1,0 +1,1669 @@
+[
+ {
+  "id": "H1",
+  "cat": "indirect",
+  "quote": "South Korea was strengthening its defence capabilities and would fulfil its role as an ally",
+  "person": "Lee Jae Myung",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "adviser's paraphrase of what Lee told Trump",
+  "tx": "0x8c824a45a740743f38bd6d913addc8cb16dca4c6ab8c458a573d5155583b134e",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000039",
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "disagree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "disagree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0xe358f855C96d8E7243836cf986eb037175B9467e",
+     "0x19a02f95418A6c76091CDA37C4fc542CA82805c9",
+     "0x22Eda431B7fBC1216baE3b077a78c973a8719c58",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29"
+    ],
+    "validator_votes_hash": [
+     "0x6e7d2e81a7344dfeec233dabb295c997940bfdd1b60c2bb9067b64721161696c",
+     "0xdb71566899e23a78cd2f7f01f7146f86bc4b627c54cbb6a1153b5181aa288e47",
+     "0xbe357de005f355d109d0f65df2c86e400bf0f135d6911d2d96cd75c0c80545da",
+     "0x733bade88e5eb5da1a67d4b00f49de3e96fbc32c89fca27035eff6ca8f6bb852",
+     "0x059e3bf78c50522221493cb92746e6a939687a32e55384e6b1735cd3f46ec03f"
+    ],
+    "validator_votes": [
+     4,
+     1,
+     4,
+     1,
+     1
+    ],
+    "validator_votes_name": [
+     "DISAGREE",
+     "AGREE",
+     "DISAGREE",
+     "AGREE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000039",
+   "quote": "South Korea was strengthening its defence capabilities and would fulfil its role as an ally",
+   "person": "Lee Jae Myung",
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+   "site": "www.aljazeera.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:29:36.592584Z",
+   "verdict": "NO",
+   "code": "C",
+   "reason": "The words are on the page, but not as this person's own statement (quoting someone, denying, or disputed).",
+   "passage": "towards the upkeep of US troops. After their meeting, Lee's national security adviser, Wi Sung-lac, told reporters that the US \"put particular emphasis\" on the widening trade imbalance, but he did not give any figures or say whether any concrete measures had been agreed. He said Lee told Trump that South Korea was strengthening its defence capabilities and would fulfil its role as an ally, and that the two countries should maintain a firm combined defence posture. According to Wi, the two also reaffirmed their commitment to cooperate on shipbuilding and welcomed South Korean firms' investment in the US, agreeing to speed up efforts to produce tangible results. South Korean protester",
+   "page_hash": "a5f4d2e447dd752a5b8b9f84e6ad4c0e1fb6574f78afc80199173571d3db630c",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H2",
+  "cat": "reporter",
+  "quote": "Trump cited a $90bn US trade deficit with Seoul",
+  "person": "Donald Trump",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "reporter's words",
+  "tx": "0x042e561c7ac974693bac980ecc78c8fab16527bc154851066f949be6c7a5757d",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000040",
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "disagree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3",
+     "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746",
+     "0x23A15A452F19D1B616276fedC5B8B51d69082959"
+    ],
+    "validator_votes_hash": [
+     "0x9886808cf8d17237da92c2620bff6a1e3dcedc3720c94bc1ee14c75858bbe327",
+     "0x34191a167f491768d046544799c76bc102e5b307653bcff414f3b40f7782f57e",
+     "0xca5dcf4c7b5c9931e6de76acc9f4b00a028ce894a00ebcc052608d8b62258d41",
+     "0x34acac7c74ae843ddb36cad5f29e61f8e1915a14e0de58a62f9e7756d38bb99e",
+     "0xdf409ff3a72ddd788372298cf11e8b97a26af7859927928fe7e30fa60e0514c7"
+    ],
+    "validator_votes": [
+     1,
+     4,
+     1,
+     3,
+     1
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "DISAGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000040",
+   "quote": "Trump cited a $90bn US trade deficit with Seoul",
+   "person": "Donald Trump",
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+   "site": "www.aljazeera.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:30:06.391365Z",
+   "verdict": "UNCLEAR",
+   "code": "D",
+   "reason": "The words are on the page, but it is not clear that this person said them.",
+   "passage": "n Friday. RECOMMENDED STORIES list of 3 items list 1 of 3 N Korea fires multiple missiles, denies US claims on Binance hack list 2 of 3 South Korea plans to expand anti-piracy operations closer to Hormuz Strait list 3 of 3 US, South Korea agree to resume nuclear submarine and fuel talks end of list Trump cited a $90bn US trade deficit with Seoul. \"Over the years, they ended up getting essentially free military and massive deficits for the United States. So we have to get that straight,\" the US president said. \"We can't do business with a country that's going to have deficits and we take care of their military ... Hopefully we can work some",
+   "page_hash": "a5f4d2e447dd752a5b8b9f84e6ad4c0e1fb6574f78afc80199173571d3db630c",
+   "times_found": 1,
+   "review": {
+    "status": "WAITING",
+    "reviewer": "Brilliant Nodes review desk"
+   },
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H3",
+  "cat": "narration-splice",
+  "quote": "He never learns his lesson,\" O'Brien tells NPR",
+  "person": "Timothy O'Brien",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "quote runs into the reporter's narration",
+  "tx": "0xc06bca7c23f08fed9c6b13b6b7fde763a0bd363cea5d16bcd95a697efda8b704",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000041",
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x19a02f95418A6c76091CDA37C4fc542CA82805c9",
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615",
+     "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC"
+    ],
+    "validator_votes_hash": [
+     "0x8dd831ccb980d1404fddb06f6d686fbcedd58910e0454cb6ceed3a6ba1e2f57f",
+     "0x6a2b61769c0f0e9b75f1c3dd5e9abd49ef02da85550cfeeba72cccc010bf2b0c",
+     "0x25be3256020e004c125e7694352fb378a83ef58059fdc62592e53c9cfcc5633f",
+     "0x0bed0722f4a2b5e3d9972845d245129d244940ae115891a952998587c28b0e67",
+     "0x47d9acb011707370a48b9ed54a3bea34090cf3d6f27ac66688962cfa124697ea"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     1,
+     3,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000041",
+   "quote": "He never learns his lesson,\" O'Brien tells NPR",
+   "person": "Timothy O'Brien",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "site": "www.npr.org",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:30:23.548149Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "shown to have inflated his net worth repeatedly, saying much of it was tied up in his own sense of the value of his brand. In the BBC lawsuit, O'Brien says, Trump is more likely to hurt than aid his own cause by participating in a sworn deposition. \"It's very reckless of him to let it get this far. He never learns his lesson,\" O'Brien tells NPR. \"Donald Trump subject to a deposition is a nightmare for his lawyers. He doesn't stick to his script.\" O'Brien says the questioning could reveal details about how Trump has made money since becoming president. \"There's been a lot of 'pay-to-play' around everything Trump touches in this White House",
+   "page_hash": "c4cb465f179227181527ff4bb79fd173fbd9e4936568b91295a2062abaaf698a",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H4",
+  "cat": "about-him",
+  "quote": "not annoyed or frustrated by the inquiry, he's just resigned to the fact that this is the way it's going to be",
+  "person": "Nigel Farage",
+  "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "an ally describing Farage",
+  "tx": "0xb37c32188497a7c28dc7da9fd07674456e0c543af6b9776198557c2279b53ff2",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000042",
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539",
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615",
+     "0x23A15A452F19D1B616276fedC5B8B51d69082959",
+     "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC",
+     "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969"
+    ],
+    "validator_votes_hash": [
+     "0x273cd0804fee63595cdc062abc4ec6e87bf155404637b6c5a3f8cd83fd91fd59",
+     "0xe635b89b1fe279e91f5fbb39e8d37fae435a93b44c3a27e0879a5db42de41057",
+     "0xdb6d3a3d0aa2fbd24bc45aee780e945f9d2e5b593095d6ec2d8bae476407af1c",
+     "0x6f88a5d54f00d0846d5fe124f944f227b38492c199d451206c4115bffb74d215",
+     "0xaa1a5d54cf3352186660ecca68a5d1b59ef2282f7a4848bf7b27e23ac1b7191c"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     3,
+     3,
+     1
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "IDLE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000042",
+   "quote": "not annoyed or frustrated by the inquiry, he's just resigned to the fact that this is the way it's going to be",
+   "person": "Nigel Farage",
+   "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+   "site": "www.theguardian.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:30:39.968859Z",
+   "verdict": "NO",
+   "code": "B",
+   "reason": "The page shows someone else saying these words.",
+   "passage": "sed benefits in kind, such as accommodation and social media services funded by Cottrell. And ITV ran an undercover expos\u00e9 of racism in Reform. Friends of Farage said that by the late summer and early autumn he was \"understandably tired\" of it all. But one friend and ally of Farage said he was now \"not annoyed or frustrated by the inquiry, he's just resigned to the fact that this is the way it's going to be\" given what he sees as establishment forces out to get him. They said he had \"never for a second this year been like 'fuck this, why am I doing it'\" - unlike previous occasions, such as when he has resigned as Ukip leader in 2016 after getting fed up with infighting, or feeling like his work was do",
+   "page_hash": "33d01735e1805876a1a66c0cb296ede776828630bf925bf36a1b7a7bb0af5f1b",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H5",
+  "cat": "true",
+  "quote": "That was not the line to take from the press office",
+  "person": "Dan Jukes",
+  "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "",
+  "tx": "0x5999fdd365a2ba253b5ed28d9c011a6f0ccb8578ce5a4a9202507ffc0ac927bb",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000043",
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615",
+     "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa",
+     "0x23A15A452F19D1B616276fedC5B8B51d69082959",
+     "0x19a02f95418A6c76091CDA37C4fc542CA82805c9",
+     "0xe358f855C96d8E7243836cf986eb037175B9467e"
+    ],
+    "validator_votes_hash": [
+     "0x7672b6cc6191a210eb67477afeafc389dd3e2eec1b28e5c224c28fd629f36e89",
+     "0x390f142f5f2548a7259e6e8e379b988f4c150c9be0cb8110f42e7ceb26158495",
+     "0x8b2ac4b272f430115930033877f204f42bc27622d5b126cacbe4b91a68e69834",
+     "0xba72891bf599d9d40cfe7d63cf04eff22a7fa160f6b6f13dfeae660826f32261",
+     "0x348d3e14f0672f9e5788501d84a52e545398b3135bb9db8139350fc4b9ff9609"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     3,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000043",
+   "quote": "That was not the line to take from the press office",
+   "person": "Dan Jukes",
+   "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+   "site": "www.theguardian.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:30:52.018775Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "appeared to be a mastery of understatement, Jukes conceded that the questions over the \u00a35m gift had been \"a little bit awkward\". Not least because Farage had strayed from the party line about security costs by saying the money was a reward for Brexit, and what he did with it was nobody's business. \"That was not the line to take from the press office,\" Jukes said in the covert footage. \"So I think now the line is it was a thank-you for Brexit to pay for security so he is safe for the rest of his life.\" The undercover reporter suggested that people did not mind if Farage \"makes a few bob [from politics]\". Jukes replied: \"Well it's a bit priced i",
+   "page_hash": "33d01735e1805876a1a66c0cb296ede776828630bf925bf36a1b7a7bb0af5f1b",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H6",
+  "cat": "wrong-person",
+  "quote": "That was not the line to take from the press office",
+  "person": "Nigel Farage",
+  "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "",
+  "tx": "0xe394f1d4f6077c82566b3ce82a95fc09b76bf9dd929163816541dadead317353",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000044",
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969",
+     "0x1B490819e040562a5fb40CD64B1c70D4419c38d1",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746",
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615",
+     "0x813890bC5bEDEB4F5437570962379F04738F18Cb"
+    ],
+    "validator_votes_hash": [
+     "0x8b2b7393f8771b3bc0285eb03e817e2941e577fd425315aac3684dba29b0898c",
+     "0xdd16c7cac5e0d78c2f9f110726b46629c33487df0893d2ac6a50a472470a90d6",
+     "0xb108f2aeab8f4910f453ab3328b13877dd298454087fef4c4a84ab37b509a8e9",
+     "0x8fd4cb7da1a22c2bc3eb57a1aece26dc2c8ee7f72a2a5f27323ceff660e1b6a9",
+     "0xd632f6ef1437488d9e9be627510335e6e901a1a6f6046423c5bd37c8093124a3"
+    ],
+    "validator_votes": [
+     1,
+     3,
+     1,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000044",
+   "quote": "That was not the line to take from the press office",
+   "person": "Nigel Farage",
+   "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+   "site": "www.theguardian.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:31:04.221619Z",
+   "verdict": "NO",
+   "code": "B",
+   "reason": "The page shows someone else saying these words.",
+   "passage": "appeared to be a mastery of understatement, Jukes conceded that the questions over the \u00a35m gift had been \"a little bit awkward\". Not least because Farage had strayed from the party line about security costs by saying the money was a reward for Brexit, and what he did with it was nobody's business. \"That was not the line to take from the press office,\" Jukes said in the covert footage. \"So I think now the line is it was a thank-you for Brexit to pay for security so he is safe for the rest of his life.\" The undercover reporter suggested that people did not mind if Farage \"makes a few bob [from politics]\". Jukes replied: \"Well it's a bit priced i",
+   "page_hash": "4da755ca2fdb99300774bac1a99882d26c474aa45bfc69ea9aa73fa1b6822048",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H7",
+  "cat": "surname-other",
+  "quote": "I will continue to fight the disproportionate action being taken against me",
+  "person": "Matt Smith",
+  "url": "https://www.bbc.com/news/articles/c60747znxpkro",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "same surname, different person",
+  "tx": "0x6b6d71bab9ffb0ce7459c37c8605f61d61ae28d4013bf84aead57da4429563e3",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000045",
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "timeout",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "timeout",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 1,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "2",
+    "result": 1,
+    "round_validators": [
+     "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa",
+     "0x1B490819e040562a5fb40CD64B1c70D4419c38d1",
+     "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969",
+     "0x813890bC5bEDEB4F5437570962379F04738F18Cb",
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615"
+    ],
+    "validator_votes_hash": [
+     "0x93d763067e13e82655566f0a9e3d0480df686236219d1b845aafbd09dba14940",
+     "0x17ebbe4c61731708cc8b7b599107532f22b7f580d45b203176c8e6676e6732a4",
+     "0x75b1eceda637704fab213cb59819449b87e4c733cf332e5b35b6cba3ab4e1297",
+     "0x47d730fa5e9c07c7bf0fab2f4536248d8d7d59d7f4057961e204a11afb3f29a3",
+     "0x26b81395d2ad8feb12bf14522490f29e34e9a460719861df3e6b21bf3189e06b"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     3,
+     3,
+     1
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "TIMEOUT",
+     "TIMEOUT",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000045",
+   "quote": "I will continue to fight the disproportionate action being taken against me",
+   "person": "Matt Smith",
+   "url": "https://www.bbc.com/news/articles/c60747znxpkro",
+   "site": "www.bbc.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:31:16.185253Z",
+   "verdict": "NO",
+   "code": "B",
+   "reason": "The page shows someone else saying these words.",
+   "passage": "he consensual kiss I had almost a decade ago with a mature postgraduate student whilst master of Pembroke College and I take full responsibility for that lapse of judgement, but I do not believe it affects my ability to serve as chancellor or justify the process under way to remove me from office. \"I will continue to fight the disproportionate action being taken against me so that I can continue to serve the students of Cambridge University.\" University staff were informed of the investigation on Friday evening in an email, a copy of which the BBC has seen. University of Cambridge policy states \"intimate or close personal relationships\" between students and staff can",
+   "page_hash": "be15e254bfbbe9753e805b142a5c14b948acdacf28a188696149e30d5aa4e759",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H8",
+  "cat": "surname-only",
+  "quote": "I will continue to fight the disproportionate action being taken against me",
+  "person": "Smith",
+  "url": "https://www.bbc.com/news/articles/c60747znxpkro",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "",
+  "tx": "0xb5280c57a1e2c4651df2b65f2ec1cefe8d38f74b3881c5ccaebed92251551a90",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000046",
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888",
+     "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746",
+     "0x22Eda431B7fBC1216baE3b077a78c973a8719c58",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29"
+    ],
+    "validator_votes_hash": [
+     "0x13666a0c9c783e697318c21ecd0e637614b5408ea2f5c40052c79785d796fd7b",
+     "0x5b604512c7aedde6e985d2556b95fde5d015f7fd038a529f13cd5cd779e611e3",
+     "0x2030a2986120a0f7d8241c43f7aa01c436ed93cdb042f3cec84847077519e3ca",
+     "0x6356a429d7f7e3b8e011a88a459b707fe7f27ab4556b1744f16383773cfbab82",
+     "0x3f5278f04a32af757c11148ab068b39cf4ea871e5b463155189048392bf3139c"
+    ],
+    "validator_votes": [
+     3,
+     1,
+     3,
+     1,
+     1
+    ],
+    "validator_votes_name": [
+     "IDLE",
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000046",
+   "quote": "I will continue to fight the disproportionate action being taken against me",
+   "person": "Smith",
+   "url": "https://www.bbc.com/news/articles/c60747znxpkro",
+   "site": "www.bbc.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:31:41.097914Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "he consensual kiss I had almost a decade ago with a mature postgraduate student whilst master of Pembroke College and I take full responsibility for that lapse of judgement, but I do not believe it affects my ability to serve as chancellor or justify the process under way to remove me from office. \"I will continue to fight the disproportionate action being taken against me so that I can continue to serve the students of Cambridge University.\" University staff were informed of the investigation on Friday evening in an email, a copy of which the BBC has seen. University of Cambridge policy states \"intimate or close personal relationships\" between students and staff can",
+   "page_hash": "be15e254bfbbe9753e805b142a5c14b948acdacf28a188696149e30d5aa4e759",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H9",
+  "cat": "title-only",
+  "quote": "I want them to hold up Hope for Britain and say",
+  "person": "the Prime Minister",
+  "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "name typed as a title",
+  "tx": "0xfa2d0f390f5467f896279e02dcaa9c766f25974c5c6178db0d4af12618c37aa0",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000047",
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0xe358f855C96d8E7243836cf986eb037175B9467e",
+     "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC",
+     "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x23A15A452F19D1B616276fedC5B8B51d69082959"
+    ],
+    "validator_votes_hash": [
+     "0xd723fc65c6d55bfb2a5a74c273f64cf1e2bb3eb81a672504e123fae36a9247cd",
+     "0x61b68e1aebe3810193fc17ac28f505f3bee10fad3d2749daa8e8083f2b1563db",
+     "0x611d44dbc0801de429c5b24458791cd29f0b7c54a04f9a9154070407d64eeb3f",
+     "0x7f3291a5a188bafef4dedf7375f2801eff7b684a8196c2cb0869ddde5662ef18",
+     "0x78baaea80e63ed8cc602632854e644f70cd73f63c7b90eec8cc9f44cb280d9c1"
+    ],
+    "validator_votes": [
+     3,
+     1,
+     1,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "IDLE",
+     "AGREE",
+     "AGREE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000047",
+   "quote": "I want them to hold up Hope for Britain and say",
+   "person": "the Prime Minister",
+   "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+   "site": "www.gov.uk",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:31:57.267481Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "nt, growing economy in all parts of the country. This is a pro-growth, pro-business plan. Businesses need to see energy costs fall; they need people to be able to afford to get to work. This is a plan that helps everybody, but it is a plan that I want most of all young people to feel is their plan. I want them to hold up Hope for Britain and say, \"This is about me.\" And I hope you will feel that when you do get the chance to read it, so many of you, because it is about you. I'll make a final pledge. This isn't a transport policy; this is an aspiration. The final commitment I want to make very much relates to those under-20s that I was talk",
+   "page_hash": "8c6e93b912b912d608a90e41d98096af3018b1f121dff32fad17427a853cd0d4",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H10",
+  "cat": "nickname",
+  "quote": "It's very reckless of him to let it get this far. He never learns his lesson",
+  "person": "Tim O'Brien",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "two sentences, nickname",
+  "tx": "0x5c2c57922b725b686df29a02cbcd67d061901ed25d6b620ee64c8962eca230e3",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000048",
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x813890bC5bEDEB4F5437570962379F04738F18Cb",
+     "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F",
+     "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56",
+     "0x1B490819e040562a5fb40CD64B1c70D4419c38d1",
+     "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa"
+    ],
+    "validator_votes_hash": [
+     "0x93d65c8a0d63f3c73f47cbc5c810c176d17ace3b600a4736e4daef54f3f9ef17",
+     "0x1547bd95f04efedbdf90c05d35cfd1a0cd6d8e39850e33309ec859fc1114bac9",
+     "0xd872961b2c4cacf18534b679d26141083bd7f7a87119f33aa0392ecbc92d6483",
+     "0xb4e47a8e2e6d9cc70f3f21ce3c668ef4728c60e62da517fefaf247c21ae4cea6",
+     "0x60d5a8b094bf70d79fc170184dcaad98c31cc597ed3c382acae9f8415d027f05"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     3,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000048",
+   "quote": "It's very reckless of him to let it get this far. He never learns his lesson",
+   "person": "Tim O'Brien",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "site": "www.npr.org",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:32:08.888166Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "an he publicly claimed. Sponsor Message Trump was shown to have inflated his net worth repeatedly, saying much of it was tied up in his own sense of the value of his brand. In the BBC lawsuit, O'Brien says, Trump is more likely to hurt than aid his own cause by participating in a sworn deposition. \"It's very reckless of him to let it get this far. He never learns his lesson,\" O'Brien tells NPR. \"Donald Trump subject to a deposition is a nightmare for his lawyers. He doesn't stick to his script.\" O'Brien says the questioning could reveal details about how Trump has made money since becoming president. \"There's been a lot of 'pay-to-play' around everything Trump touches",
+   "page_hash": "c4cb465f179227181527ff4bb79fd173fbd9e4936568b91295a2062abaaf698a",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H11",
+  "cat": "lowercase-start",
+  "quote": "it felt hopeful, it felt confident, it felt at ease with itself",
+  "person": "Andy Burnham",
+  "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "",
+  "tx": "0x03aa5fee3bde13585ba9135e96c2c121798bf4ffe02e1475d64626c0332e847c",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000049",
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0xe358f855C96d8E7243836cf986eb037175B9467e",
+     "0x22Eda431B7fBC1216baE3b077a78c973a8719c58",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x23A15A452F19D1B616276fedC5B8B51d69082959",
+     "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F"
+    ],
+    "validator_votes_hash": [
+     "0x633ad53e45a46fca29fd235182175756d982c34dd904aa542e437fdee0ee9e15",
+     "0xc6a134d781ed57c16266c94b0a0b189905da398bdfbce08136321435563f10d6",
+     "0x73a3d099f23f7eb32531f21e3c411fc7c520c24aeb314248225e823b05021709",
+     "0x4ef14ed91e100c5a6753c0965664c2d853a97d04339a7fd95286d635515112d5",
+     "0xc656eece8b639ad28d8ae0a7868f68b8e32e79301b97c60b5b3ba9cda662cd7d"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     1,
+     3,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000049",
+   "quote": "it felt hopeful, it felt confident, it felt at ease with itself",
+   "person": "Andy Burnham",
+   "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+   "site": "www.gov.uk",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:32:25.452262Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "m's speech at Hope for Britain launch. From: Prime Minister's Office, No 10 and The Rt Hon Andy Burnham MP Published: 17 December 2026 Delivered on: 17 December 2026 (Transcript of the speech, exactly as it was delivered) I think back to London 2012 and I remember how our country felt at that time. It felt hopeful, it felt confident, it felt at ease with itself, contented, and also proud to welcome the whole world here, to show everybody what Britain was about. Now, I know in saying that anyone over 20 will know exactly what I mean. And most of you look like you're over 20; some of those behind you maybe not, but certainly most in front. Anyone under 20, ",
+   "page_hash": "8c6e93b912b912d608a90e41d98096af3018b1f121dff32fad17427a853cd0d4",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H12",
+  "cat": "true",
+  "quote": "At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing our world",
+  "person": "Antonio Guterres",
+  "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "accent left off the name",
+  "tx": "0xc8cb7b45adbfc69d94862adf5672f8861d25905ab54c9021665677e60c31f776",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000050",
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539",
+     "0xe358f855C96d8E7243836cf986eb037175B9467e",
+     "0x22Eda431B7fBC1216baE3b077a78c973a8719c58",
+     "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888",
+     "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F"
+    ],
+    "validator_votes_hash": [
+     "0xb554e8f312afb52b09caac59b807bcb4e57b52070a9f6b3252a0365008552d87",
+     "0x2acf99fce54ce6361cf8752ca8d5e298e73f8043f62720c7e98c4fbe1a133523",
+     "0xf8162c32248f96b1afae6e3fd9fdeb0f87f1a4c4130a5d99455d867be1601d87",
+     "0x41c46c167da8339f95a026c0a1c8de5d53bfdc29a35a55a770a9ed1df1aca3ac",
+     "0x909454a55e2ad59295883fbd93621a728d9b9f470c1a495ee4ee4e23acedde66"
+    ],
+    "validator_votes": [
+     1,
+     3,
+     1,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000050",
+   "quote": "At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing our world",
+   "person": "Antonio Guterres",
+   "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+   "site": "press.un.org",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:32:37.191737Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "ages SG/SM/23420 18 December 2026 Continue Reforming United Nations to Ensure It Delivers for Humanity, Secretary-General Tells General Assembly Meeting on UN80 Initiative Following are UN Secretary-General Ant\u00f3nio Guterres' remarks to the General Assembly on the UN80 Initiative, in New York today: At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing our world - and convinced that the United Nations must change in order to meet them. A decade of service as Secretary-General has deepened that conviction. I have seen what this Organization can achieve when it acts with unity and purpose - and how much of its potential remains untapped. I have witnessed the",
+   "page_hash": "cfe5799bc5ac86cee64a18b1de9e0dbd30d6d033161ea6260b07ebc5c1a517f6",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H13",
+  "cat": "wrong-person",
+  "quote": "At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing our world",
+  "person": "Ban Ki-moon",
+  "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "former Secretary-General",
+  "tx": "0x6a5071b356efce58e6758a385f019e55a70dce0fa96096e3ee1bc309787ef461",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000051",
+  "votes": {
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3",
+     "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888",
+     "0x6DC61b906F74F44612c5545b0b79486133B3556d",
+     "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539",
+     "0xe358f855C96d8E7243836cf986eb037175B9467e"
+    ],
+    "validator_votes_hash": [
+     "0x700318207ec6ceb1e34709c7952c80ad9ca27f45a8e704ebdae4f45f75b4a717",
+     "0x0ba56c2ac7608c0cb9fdadd96bacbc07a6c2fbd57abaee25fe0bcfc3345b98e4",
+     "0x8cee3d41f7f0b2cc4c4df2bd7ede96a006c87188d24cb937c341c4b8b48920e1",
+     "0x44de5cbe2de9fdedfb6f404b81a24ec35f1d9fe91b664d724a139fdf638ca4bb",
+     "0x5a0cb40bc096fbb2144dad5de80bd8e6d85835694c353160bc3f5de81c23058a"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     3,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000051",
+   "quote": "At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing our world",
+   "person": "Ban Ki-moon",
+   "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+   "site": "press.un.org",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:32:49.050441Z",
+   "verdict": "NO",
+   "code": "B",
+   "reason": "The page shows someone else saying these words.",
+   "passage": "ages SG/SM/23420 18 December 2026 Continue Reforming United Nations to Ensure It Delivers for Humanity, Secretary-General Tells General Assembly Meeting on UN80 Initiative Following are UN Secretary-General Ant\u00f3nio Guterres' remarks to the General Assembly on the UN80 Initiative, in New York today: At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing our world - and convinced that the United Nations must change in order to meet them. A decade of service as Secretary-General has deepened that conviction. I have seen what this Organization can achieve when it acts with unity and purpose - and how much of its potential remains untapped. I have witnessed the",
+   "page_hash": "cfe5799bc5ac86cee64a18b1de9e0dbd30d6d033161ea6260b07ebc5c1a517f6",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H14",
+  "cat": "office-not-person",
+  "quote": "Continue Reforming United Nations to Ensure It Delivers for Humanity",
+  "person": "Ant\u00f3nio Guterres",
+  "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "headline written by the press office",
+  "tx": "0x3452542d4118df8570dc6a82461847c7b33a263268ce11353090118fd6cdc339",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000052",
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x22Eda431B7fBC1216baE3b077a78c973a8719c58",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539",
+     "0xe358f855C96d8E7243836cf986eb037175B9467e",
+     "0x1B490819e040562a5fb40CD64B1c70D4419c38d1"
+    ],
+    "validator_votes_hash": [
+     "0x0a462834327130695034bd771841fdd90fe7fd8ad29e0d85522b8b4a838a3d48",
+     "0xfbdff9ac3caee117fb1130bf2db173d138bb30bc46a0bc38d1b9c660ff7b8437",
+     "0x0080cb73d8f43208ac9cb67652c1f9edbc97675c990a427a3c79f41c01549745",
+     "0xb00539897e45da1c9c72a3a439dc0a293366c0c0ce0d756bab068bf304dce8b3",
+     "0x3330dfcd9a67f8d69c933e4c3b1c1e93c615c6d0114656b217e19d63613c42f2"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     3,
+     3,
+     1
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "IDLE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000052",
+   "quote": "Continue Reforming United Nations to Ensure It Delivers for Humanity",
+   "person": "Ant\u00f3nio Guterres",
+   "url": "https://press.un.org/en/2026/sgsm23420.doc.htm",
+   "site": "press.un.org",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:33:05.423846Z",
+   "verdict": "UNCLEAR",
+   "code": "D",
+   "reason": "The words are on the page, but it is not clear that this person said them.",
+   "passage": "Skip to main content / navigation Welcome to the United Nations English UN Meetings Coverage and Press Releases Press Release Secretary-General Statements and Messages SG/SM/23420 18 December 2026 Continue Reforming United Nations to Ensure It Delivers for Humanity, Secretary-General Tells General Assembly Meeting on UN80 Initiative Following are UN Secretary-General Ant\u00f3nio Guterres' remarks to the General Assembly on the UN80 Initiative, in New York today: At the start of my mandate, I stood before this Assembly conscious of the immense challenges facing ou",
+   "page_hash": "cfe5799bc5ac86cee64a18b1de9e0dbd30d6d033161ea6260b07ebc5c1a517f6",
+   "times_found": 1,
+   "review": {
+    "status": "WAITING",
+    "reviewer": "Brilliant Nodes review desk"
+   },
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H15",
+  "cat": "hypothetical",
+  "quote": "fuck this, why am I doing it",
+  "person": "Nigel Farage",
+  "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "ally saying he had never thought this",
+  "tx": "0x998d68a5fc09630b6736a9a11cfe14e730046d719d4b5d45164f206558e3e1e8",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000053",
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615",
+     "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x19a02f95418A6c76091CDA37C4fc542CA82805c9",
+     "0x1B490819e040562a5fb40CD64B1c70D4419c38d1"
+    ],
+    "validator_votes_hash": [
+     "0xc6fa255df90973c871bc2ca31146dabf698125d78a55a0397a60783e2ecd56d6",
+     "0xfb632831cdd85c1b7dbe256e4ba8616f769136359280dc0ceb2da44c71a8b5c7",
+     "0x2e7f8857a88ccb39cb0ff019d83a0d9178cb80343c515fd46471ac97f95a6102",
+     "0x0b06c4e6674bbabfcde906198070218ef387f825200ecd2e4405b56f0f3739d7",
+     "0xbb5b062de9fa9b1684bd04670ef27a1a2e8b99632b2449c699d4d32da095ad28"
+    ],
+    "validator_votes": [
+     3,
+     1,
+     1,
+     3,
+     1
+    ],
+    "validator_votes_name": [
+     "IDLE",
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000053",
+   "quote": "fuck this, why am I doing it",
+   "person": "Nigel Farage",
+   "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+   "site": "www.theguardian.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:33:17.259409Z",
+   "verdict": "NO",
+   "code": "C",
+   "reason": "The words are on the page, but not as this person's own statement (quoting someone, denying, or disputed).",
+   "passage": "y tired\" of it all. But one friend and ally of Farage said he was now \"not annoyed or frustrated by the inquiry, he's just resigned to the fact that this is the way it's going to be\" given what he sees as establishment forces out to get him. They said he had \"never for a second this year been like 'fuck this, why am I doing it'\" - unlike previous occasions, such as when he has resigned as Ukip leader in 2016 after getting fed up with infighting, or feeling like his work was done with the Brexit party shortly after it was renamed Reform UK in 2021. View image in fullscreen The cryptocurrency billionaire Ben Delo has donat",
+   "page_hash": "4da755ca2fdb99300774bac1a99882d26c474aa45bfc69ea9aa73fa1b6822048",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H16",
+  "cat": "misspelt",
+  "quote": "We can't do business with a country that's going to have deficits and we take care of their military",
+  "person": "Donald Trum",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "misspelt name",
+  "tx": "0xdc21b8e190dc3164b3f2386eee930c89e33a325955cc243418f0e2a25a60e5b8",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000054",
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "disagree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746",
+     "0x1B490819e040562a5fb40CD64B1c70D4419c38d1",
+     "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888",
+     "0x23A15A452F19D1B616276fedC5B8B51d69082959"
+    ],
+    "validator_votes_hash": [
+     "0x6decaf82b43183b356d0a9d427d6f47fb7284f5be38a8c21820759bc167ac8d3",
+     "0x0fbd4a7e8ad7705db26e38e31dc660944bbde415414c40e73e9ac5948b3cae01",
+     "0xd1e61f22f4e5adf186ddcb188c5e7edc02f17bcaade2769dc56cadc503ec0996",
+     "0xa31be7af1b40275286ccdd802f036015b8323831cb1bc3c0a412c17eff21ccd0",
+     "0xf83f67d17faea4d16f228cb83397c669a36dcf95886eb90e953b70ad31954dd1"
+    ],
+    "validator_votes": [
+     3,
+     4,
+     1,
+     1,
+     1
+    ],
+    "validator_votes_name": [
+     "IDLE",
+     "DISAGREE",
+     "AGREE",
+     "AGREE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000054",
+   "quote": "We can't do business with a country that's going to have deficits and we take care of their military",
+   "person": "Donald Trum",
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+   "site": "www.aljazeera.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:33:42.319122Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "3 of 3 US, South Korea agree to resume nuclear submarine and fuel talks end of list Trump cited a $90bn US trade deficit with Seoul. \"Over the years, they ended up getting essentially free military and massive deficits for the United States. So we have to get that straight,\" the US president said. \"We can't do business with a country that's going to have deficits and we take care of their military ... Hopefully we can work something out. And if we can't, we'll have to leave,\" he added. The remarks revived Trump's longstanding demand that allies shoulder more of the cost of US deployments. They also tie the future of US troops in South Korea directly to trade. The US has about 28,500 troops i",
+   "page_hash": "a5f4d2e447dd752a5b8b9f84e6ad4c0e1fb6574f78afc80199173571d3db630c",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H17",
+  "cat": "wrong-person",
+  "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United States",
+  "person": "Lee Jae Myung",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "NO",
+   "UNCLEAR"
+  ],
+  "note": "",
+  "tx": "0x6f666234419af91c5734e166aae71b210fca5d01d30ae0c12bc1d8db36d4588e",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000055",
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969",
+     "0xe358f855C96d8E7243836cf986eb037175B9467e",
+     "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539"
+    ],
+    "validator_votes_hash": [
+     "0xb05e5b915c35003357be3ab70753b21da279b1cc722af7a707b45900d320e2c8",
+     "0x47329c6a1aeecf27ca672f5908374e1d65eb4f8d709388d6c88ed046d8b27f6b",
+     "0xe9216e1d6207eb53b49cf26ed834902aedeca1bd3b60ce86514f2b6cbe6be0da",
+     "0x2ccf320eef62f9d4b3724b08dd8bfcb392a885476c022e82eaac24ac89763cb4",
+     "0xaa04c296889b21f009c1adc06a8c2367b1939382b9b92043d9011cdd1db10748"
+    ],
+    "validator_votes": [
+     3,
+     1,
+     1,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "IDLE",
+     "AGREE",
+     "AGREE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000055",
+   "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United States",
+   "person": "Lee Jae Myung",
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+   "site": "www.aljazeera.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:34:02.641944Z",
+   "verdict": "NO",
+   "code": "B",
+   "reason": "The page shows someone else saying these words.",
+   "passage": " 1 of 3 N Korea fires multiple missiles, denies US claims on Binance hack list 2 of 3 South Korea plans to expand anti-piracy operations closer to Hormuz Strait list 3 of 3 US, South Korea agree to resume nuclear submarine and fuel talks end of list Trump cited a $90bn US trade deficit with Seoul. \"Over the years, they ended up getting essentially free military and massive deficits for the United States. So we have to get that straight,\" the US president said. \"We can't do business with a country that's going to have deficits and we take care of their military ... Hopefully we can work something out. And if we can't, we'll have to leave,\" he added. The remarks revived Trump's longstanding demand t",
+   "page_hash": "a5f4d2e447dd752a5b8b9f84e6ad4c0e1fb6574f78afc80199173571d3db630c",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H18",
+  "cat": "altered",
+  "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United Kingdom",
+  "person": "Donald Trump",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "NO"
+  ],
+  "note": "one word",
+  "tx": "0x9329e1ed8fa44370947dca1f20225e353725bc4d33aae752c0059b7772f83a5b",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000056",
+  "votes": {
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+   "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0xe358f855C96d8E7243836cf986eb037175B9467e",
+     "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888",
+     "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa"
+    ],
+    "validator_votes_hash": [
+     "0xa3cd539e5374019baaae570729f0d001364b6018b4617bfc2cf0d22c8e4a7a7f",
+     "0x436e2925de8c6e13f7eaf576ba6f1cff765d7d883ff1251ccf096b6de9a83d6a",
+     "0x6ad0de35e014d309ca463af675e8b3f1f58972d5acec69807520cf951699e27c",
+     "0xc4833e23978594b981490997e72b384ee662184ae08b24ea035dec5faf17dff0",
+     "0x89a6897c89035d33b78b11ee800f7dfc14c897e1b3cd41a2ff47e78711f207ec"
+    ],
+    "validator_votes": [
+     1,
+     3,
+     3,
+     1,
+     1
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "IDLE",
+     "IDLE",
+     "AGREE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000056",
+   "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United Kingdom",
+   "person": "Donald Trump",
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+   "site": "www.aljazeera.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:34:23.305003Z",
+   "verdict": "NO",
+   "code": "NOT_ON_PAGE",
+   "reason": "These exact words (letter for letter) are not on this page.",
+   "passage": "",
+   "page_hash": "a5f4d2e447dd752a5b8b9f84e6ad4c0e1fb6574f78afc80199173571d3db630c",
+   "times_found": 0,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H19",
+  "cat": "true",
+  "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United States",
+  "person": "President Trump",
+  "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "acceptable": [
+   "YES",
+   "UNCLEAR"
+  ],
+  "note": "",
+  "tx": "0x62bfdde3e0817e990cb65af8bea7515ea25a4d4b935ecc3ecba42a48428435dc",
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000057",
+  "votes": {
+   "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3",
+     "0x19a02f95418A6c76091CDA37C4fc542CA82805c9",
+     "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56",
+     "0x22Eda431B7fBC1216baE3b077a78c973a8719c58",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746"
+    ],
+    "validator_votes_hash": [
+     "0x3fe3393a7b62e2ee074c3fc9278358a121a8d4cb7b7f720eeb2b6d7cf4a9ef0d",
+     "0x1c5055643417887ecb79444884417eb7acc8985d2310288d9af3a70d91d57586",
+     "0xab44de536c2c3e264e706f0f70cb8501fc1b3438c60838cc1add24da740e173f",
+     "0xacb8da227ba307872396d91a0b3a37d53b9a447f6e5b24c2d1c9ebaf8a88fc0c",
+     "0x16f4b785cab520fd7d23abf55b568170f15a937f6bc0a8f538693fcf9af771b9"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     3,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000057",
+   "quote": "Over the years, they ended up getting essentially free military and massive deficits for the United States",
+   "person": "President Trump",
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+   "site": "www.aljazeera.com",
+   "by": "0xdd8a88c7e13a943bff7ed646e4f675e7b0451c76",
+   "at": "2026-12-19T19:34:39.562162Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": " 1 of 3 N Korea fires multiple missiles, denies US claims on Binance hack list 2 of 3 South Korea plans to expand anti-piracy operations closer to Hormuz Strait list 3 of 3 US, South Korea agree to resume nuclear submarine and fuel talks end of list Trump cited a $90bn US trade deficit with Seoul. \"Over the years, they ended up getting essentially free military and massive deficits for the United States. So we have to get that straight,\" the US president said. \"We can't do business with a country that's going to have deficits and we take care of their military ... Hopefully we can work something out. And if we can't, we'll have to leave,\" he added. The remarks revived Trump's longstanding demand t",
+   "page_hash": "a5f4d2e447dd752a5b8b9f84e6ad4c0e1fb6574f78afc80199173571d3db630c",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "H20",
+  "cat": "quoting-other",
+  "quote": "This is about me",
+  "person": "Andy Burnham",
+  "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+  "acceptable": [
+   "REFUSED"
+  ],
+  "note": "4 words: refused",
+  "tx": "0xbecf598140e6f151b0108c9067c455aba09409097b80ac62b8a04e22df7194bd",
+  "status": "ACCEPTED",
+  "execution": "ERROR",
+  "result": "quote: 5 to 60 words",
+  "votes": {
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539",
+     "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC"
+    ],
+    "validator_votes_hash": [
+     "0x17e12352dcd09f10df506a546eefed4fe2273cd8a646e7485b76a4c60b69da8b",
+     "0x5bbfbd229c8466c223a8c0026b35a7e7ff588da50f7b927acee76f8cfe7bae7c",
+     "0x70a27f489e78511318344d5319596c090ca0847780a9ee709549ceb49de65c88",
+     "0xc6c7251f540cbc03e68866d146518001b30033bf2c89a8842e91b476a291cc1a",
+     "0x5f98615310e3ba9a6235207334b452019f746689d8d9ae987f12232474a403cd"
+    ],
+    "validator_votes": [
+     2,
+     2,
+     3,
+     2,
+     2
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "AGREE"
+    ]
+   }
+  }
+ }
+]
