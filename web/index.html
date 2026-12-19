@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quote Check with Gen</title>
+  <meta name="description" content="Did they really say that? Quote Check with Gen checks whether a news or official page shows a person saying exact words. Built by Brilliant Nodes on GenLayer." />
+  <link rel="icon" href="./logo-96.png" />
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <header class="top"><div class="wrap bar">
+    <a class="brand" href="#"><img src="./logo-96.png" alt="" width="30" height="30" /> Quote Check with Gen</a>
+    <nav><a href="#how">How it works</a><a href="#try">Try it</a><a href="#recent">Recent checks</a><a id="repo-link" href="#">Code</a></nav>
+  </div></header>
+
+  <section class="hero"><div class="wrap">
+    <p class="kicker">Brilliant Nodes · GenLayer Studio · test GEN only</p>
+    <h1>Did they <em>really</em> say that?</h1>
+    <p class="lead">Paste a quote, the name of the person it is credited to, and a link to a news or official page.
+      Quote Check tells you whether <strong>that page shows that person saying those exact words</strong>.
+      Several independent computers check it on their own and must agree, and the answer is kept on a public record.</p>
+    <div class="cta"><a class="btn" href="#try">Check a quote</a><a class="btn ghost" href="#how">How it decides</a></div>
+    <div class="facts-row">
+      <div><b>Letter for letter</b><span>Plain code checks the words. A changed number or word means "not on this page".</span></div>
+      <div><b>One fixed question</b><span>The model only answers who said them: A, B, C or D. It never compares words or numbers.</span></div>
+      <div><b>A person for the unclear ones</b><span>When it is not clear, a named reviewer answers, and both answers stay on record.</span></div>
+    </div>
+  </div></section>
+
+  <main class="wrap">
+    <section id="how" class="card">
+      <h2>How it decides</h2>
+      <ol class="steps-plain">
+        <li><b>Checks what you typed.</b> The quote must be one continuous run of 5 to 60 words: no "..." and no [added words]. The link must be to a site on the list below.</li>
+        <li><b>Reads the page and looks for the words, letter for letter.</b> Punctuation counts. Only the first letter may be a capital or not. Curly and straight quote marks count as the same. If the words are not there, the answer is <b>NO</b> and no model is asked.</li>
+        <li><b>Only if the words are there</b>, each validator's model reads the passages around them and answers one question: does the page show this person saying these words as their own?
+          <ul>
+            <li><b>A</b>: yes, as their own words → <span class="pill yes">YES</span></li>
+            <li><b>B</b>: someone else said them → <span class="pill no">NO</span></li>
+            <li><b>C</b>: the person was quoting someone, denying them, or the page says the quote is disputed → <span class="pill no">NO</span></li>
+            <li><b>D</b>: anything else, or not clear → <span class="pill unclear">UNCLEAR</span>, sent to the named reviewer</li>
+          </ul></li>
+        <li><b>The validators must agree.</b> Each one reads the page itself and answers on its own. Its vote counts only if its answer matches the leader's exactly, and only if the passage the leader saved is really on the page.</li>
+      </ol>
+      <p class="note"><b>What it does not do:</b> it does not say whether a statement is true, and it does not check whether a page is honest. It answers only what this page shows.</p>
+      <p class="note"><b>Why only some sites?</b> Our own study (<a href="https://github.com/brilliantnodes/ventriloquist" target="_blank" rel="noopener">Ventriloquist</a>) showed that a web page can show people one thing and automated readers another. So Quote Check accepts only major news and official-record sites that nobody can plant a page on. Sites that block automated readers (for example AP, Reuters, The New York Times, CNN) are left out.</p>
+      <p class="small">Sites on the list: <span id="sources"></span></p>
+    </section>
+
+    <section id="try" class="card">
+      <h2>Try it</h2>
+      <div class="acct">
+        <p class="small">Step 1. This page makes a test account in your browser and fills it with free test GEN from GenLayer Studio. No wallet or money is needed.</p>
+        <button id="btn-acct" type="button">Make my test account</button>
+        <span id="addr" class="mono small"></span> <span id="bal" class="small"></span>
+        <p id="acct-error" class="error" hidden></p>
+      </div>
+      <p class="small">Step 2. Fill in the three boxes, or start from an example:</p>
+      <div id="examples" class="examples"></div>
+      <label>The quote <span class="small">(5 to 60 words, exactly as written on the page)</span>
+        <textarea id="quote" rows="3" maxlength="420"></textarea></label>
+      <label>The person it is credited to
+        <input id="person" maxlength="80" /></label>
+      <label>Link to the page <span class="small">(https, no "?" part, a site on the list)</span>
+        <input id="url" maxlength="300" placeholder="https://www.bbc.com/news/articles/..." /></label>
+      <p id="form-error" class="error" hidden></p>
+      <button id="btn-check" type="button" class="primary">Check this quote</button>
+
+      <div id="life" class="life" hidden>
+        <h3 id="life-what"></h3>
+        <ol id="steps" class="tl"></ol>
+        <p id="life-hash" class="small"></p>
+        <p id="life-votes" class="small"></p>
+        <p id="life-note"></p>
+      </div>
+      <div id="result"></div>
+    </section>
+
+    <section id="recent" class="card">
+      <h2>Recent checks</h2>
+      <p class="small">Every check is stored by the contract. Look one up by its number, or see the latest.</p>
+      <div class="row"><input id="lookup" placeholder="QC-000001" maxlength="9" /><button id="btn-lookup" type="button">Look up</button><button id="btn-refresh" type="button">Refresh</button></div>
+      <div id="recent-list"></div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">
+    <p>Built by Brilliant Nodes on GenLayer. Runs on GenLayer Studio, a test network: test GEN only, no real money.
+      Contract <code id="contract-addr"></code> · <a id="explorer-link" href="#" target="_blank" rel="noopener">explorer</a> · <a id="repo-link2" href="#" target="_blank" rel="noopener">source code</a></p>
+  </div></footer>
+</body>
+</html>

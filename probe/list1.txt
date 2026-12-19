@@ -1,0 +1,8 @@
+https://www.bbc.com/news html
+https://www.theguardian.com/politics html
+https://www.npr.org/sections/politics/ html
+https://www.gov.uk/government/speeches html
+https://www.pbs.org/newshour/politics html
+https://www.cbsnews.com/politics/ html
+https://www.aljazeera.com/news/ html
+https://press.un.org/en html

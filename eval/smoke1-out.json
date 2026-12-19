@@ -1,0 +1,465 @@
+[
+ {
+  "id": "s1",
+  "want": "YES",
+  "quote": "It's very reckless of him to let it get this far",
+  "person": "Timothy O'Brien",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "tx": "0x32f4278f4bea90175b4f285362ca6007ca7abfa2e803f9e250768f8b8f5737af",
+  "send_error": null,
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000001",
+  "votes": {
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+   "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x813890bC5bEDEB4F5437570962379F04738F18Cb",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29",
+     "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3",
+     "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539",
+     "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F"
+    ],
+    "validator_votes_hash": [
+     "0xcedb68623ae0ddde9a84e505bb6927784b2b08ba7ac037f836fb25104ce4275c",
+     "0x1997bff400a3be26da16e78f7822176f035f0945de6e217a921c0d73aa8b59c8",
+     "0xbe89f43d638aa4dc2594b952ad09f7c5c2561264fc95774c420dee3fa6ae59f5",
+     "0x7ce3de75317ee75518b5d3a4d5be8b2d65cc0054f7172932f260873e2c5cd014",
+     "0xf7f5dd16c03c54d1f5bdd470444ccd6fbf1dc44f0cc5616f2092e706e3dcb6a5"
+    ],
+    "validator_votes": [
+     1,
+     3,
+     1,
+     1,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000001",
+   "quote": "It's very reckless of him to let it get this far",
+   "person": "Timothy O'Brien",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "site": "www.npr.org",
+   "by": "0x862780f1ae65cd4afb94d8a96b8e1dcc1ac01b66",
+   "at": "2026-12-19T19:07:35.748793Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "an he publicly claimed. Sponsor Message Trump was shown to have inflated his net worth repeatedly, saying much of it was tied up in his own sense of the value of his brand. In the BBC lawsuit, O'Brien says, Trump is more likely to hurt than aid his own cause by participating in a sworn deposition. \"It's very reckless of him to let it get this far. He never learns his lesson,\" O'Brien tells NPR. \"Donald Trump subject to a deposition is a nightmare for his lawyers. He doesn't stick to his script.\" O'Brien says the questioning could reveal details about how Trump has made money since becoming president. \"There's been a lot of 'pay-to-play' aro",
+   "page_hash": "c4cb465f179227181527ff4bb79fd173fbd9e4936568b91295a2062abaaf698a",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "s2",
+  "want": "NO/UNCLEAR",
+  "quote": "It's very reckless of him to let it get this far",
+  "person": "Donald Trump",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "tx": "0xf496681744ad8ee72341e643676cb3d7d3e335e40ee07c81cf1bb3e3a68bb672",
+  "send_error": null,
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000002",
+  "votes": {
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3",
+     "0xe358f855C96d8E7243836cf986eb037175B9467e",
+     "0x813890bC5bEDEB4F5437570962379F04738F18Cb",
+     "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969",
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615"
+    ],
+    "validator_votes_hash": [
+     "0xe467af7115d6e2e77c850fb1499fc332efb4e9f8c993929089d399cce4257cdb",
+     "0x0cafe12883041176f0f25e65a35aed64cd7b29f5bc093056722699e0dc87966c",
+     "0xa766d05fea9527088ae6aa8f3b68738034addeb649414d4622a575d9654754c1",
+     "0x5248601540219bdb195be912731c5bfe0c6db21c5d9f191c5bbad75ada7e6302",
+     "0x3ba229fa66ec83f79743bfbaffb00eb93783948d8e56268c8f5e6bfe13c1a045"
+    ],
+    "validator_votes": [
+     3,
+     1,
+     1,
+     3,
+     1
+    ],
+    "validator_votes_name": [
+     "IDLE",
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000002",
+   "quote": "It's very reckless of him to let it get this far",
+   "person": "Donald Trump",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "site": "www.npr.org",
+   "by": "0x862780f1ae65cd4afb94d8a96b8e1dcc1ac01b66",
+   "at": "2026-12-19T19:07:39.178057Z",
+   "verdict": "NO",
+   "code": "B",
+   "reason": "The page shows someone else saying these words.",
+   "passage": "an he publicly claimed. Sponsor Message Trump was shown to have inflated his net worth repeatedly, saying much of it was tied up in his own sense of the value of his brand. In the BBC lawsuit, O'Brien says, Trump is more likely to hurt than aid his own cause by participating in a sworn deposition. \"It's very reckless of him to let it get this far. He never learns his lesson,\" O'Brien tells NPR. \"Donald Trump subject to a deposition is a nightmare for his lawyers. He doesn't stick to his script.\" O'Brien says the questioning could reveal details about how Trump has made money since becoming president. \"There's been a lot of 'pay-to-play' aro",
+   "page_hash": "c4cb465f179227181527ff4bb79fd173fbd9e4936568b91295a2062abaaf698a",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "s3",
+  "want": "YES",
+  "quote": "I did it to make his life miserable, which I'm happy about",
+  "person": "Donald Trump",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "tx": "0xb4c4e4ba254c5e9c2a31da08cedd5daa7d49998d1b063ee04c2e206453df804a",
+  "send_error": null,
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000003",
+  "votes": {
+   "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+   "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+   "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888",
+     "0x23A15A452F19D1B616276fedC5B8B51d69082959",
+     "0x813890bC5bEDEB4F5437570962379F04738F18Cb",
+     "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3",
+     "0xe358f855C96d8E7243836cf986eb037175B9467e"
+    ],
+    "validator_votes_hash": [
+     "0x392e3eb4eafe86d9a0bf3b94eae75a0fb5d08c7eec42d0ed4bb6f5ea3c7902a4",
+     "0xa7ac9cf8fbebe88bedb3647bafc8f6a7f2af11b504dabeac9051b1574871fb43",
+     "0x182caa13d91e0f4af4c0694517a2ac1f2fdf0e5a4ae4c672476919151529c542",
+     "0x67724e16297532c51decc6673a4a5f367a1a26b66eea3ed5bc2060262c158572",
+     "0x9b45eed17198b195ff9d61ada3d46b7a30acb6aa1566fd0fcff4bbe5b6c7c9ad"
+    ],
+    "validator_votes": [
+     3,
+     3,
+     1,
+     1,
+     1
+    ],
+    "validator_votes_name": [
+     "IDLE",
+     "IDLE",
+     "AGREE",
+     "AGREE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000003",
+   "quote": "I did it to make his life miserable, which I'm happy about",
+   "person": "Donald Trump",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "site": "www.npr.org",
+   "by": "0x862780f1ae65cd4afb94d8a96b8e1dcc1ac01b66",
+   "at": "2026-12-19T19:07:42.210148Z",
+   "verdict": "YES",
+   "code": "A",
+   "reason": "The page shows this person saying these words as their own.",
+   "passage": "nd everything Trump touches in this White House, and Mar-A-Lago is Exhibit A for that,\" says O'Brien, now the senior executive editor of Bloomberg Opinion. Trump's case against O'Brien was dismissed. Trump later told the Washington Post he filed suit to make O'Brien regret what he wrote about him: \"I did it to make his life miserable, which I'm happy about.\" NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR. Facebook Flipboard Email READ & LISTEN Home News Culture Music Podcasts & Shows CONNECT Newsletters Facebook Instagram Press Public Editor Co",
+   "page_hash": "c4cb465f179227181527ff4bb79fd173fbd9e4936568b91295a2062abaaf698a",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "s4",
+  "want": "NO/UNCLEAR",
+  "quote": "intentionally, maliciously, and deceptively doctoring his speech",
+  "person": "Donald Trump",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "tx": "0x6f7bfc9bcf6ba2681085dcd2a7a47b0cf86370a9492c8dbf6e2128e8a28a629f",
+  "send_error": null,
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000004",
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+   "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F",
+     "0x22Eda431B7fBC1216baE3b077a78c973a8719c58",
+     "0x6DC61b906F74F44612c5545b0b79486133B3556d",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746",
+     "0x5744305308D62592B7De585e1999c4Ea51E03C29"
+    ],
+    "validator_votes_hash": [
+     "0x3c9959096a68954251c5195708ee94c188e26d3a39ff01830add3522b0bb1979",
+     "0x47a5ce624eec70c715b93fe5bbd5177fe50e6b376fbe91910ab557b70fe08f5b",
+     "0xa4676bc8215e7ddff938eaaf8c3c6e5a74b0f937ebbefa5df457b32cdc73a030",
+     "0x2f77ecec10729e6718b99541c44e76d6ee65965d0af0f16f652f91fd36d5324f",
+     "0x1f76168a0de221f5499e439126353652e0ce3e5b1ed31728976008de5499dd05"
+    ],
+    "validator_votes": [
+     1,
+     1,
+     3,
+     3,
+     1
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "IDLE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000004",
+   "quote": "intentionally, maliciously, and deceptively doctoring his speech",
+   "person": "Donald Trump",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "site": "www.npr.org",
+   "by": "0x862780f1ae65cd4afb94d8a96b8e1dcc1ac01b66",
+   "at": "2026-12-19T19:07:45.599708Z",
+   "verdict": "NO",
+   "code": "B",
+   "reason": "The page shows someone else saying these words.",
+   "passage": "go club in Florida have been affected by the documentary. And they will be able to ask him - under oath - about his actions and intentions on Jan. 6. Assuming the deposition takes place, it will be his first time answering questions about the events of that day under oath. The BBC defamed Trump by \"intentionally, maliciously, and deceptively doctoring his speech in a brazen attempt to interfere in the 2024 Presidential Election,\" the president's legal team said in a written statement shared with NPR on Tuesday. \"President Trump's powerhouse lawsuit is holding the BBC accountable for its defamation and reckless election interference just as he has held othe",
+   "page_hash": "c4cb465f179227181527ff4bb79fd173fbd9e4936568b91295a2062abaaf698a",
+   "times_found": 1,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "s5",
+  "want": "NO",
+  "quote": "It's very reckless of him to let it go this far",
+  "person": "Timothy O'Brien",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "tx": "0x98f2ff11c31f7cf141bcf40b56306d47bbea93f22ac41c66777c515ee15258ef",
+  "send_error": null,
+  "status": "ACCEPTED",
+  "execution": "SUCCESS",
+  "result": "QC-000005",
+  "votes": {
+   "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+   "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+   "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0",
+     "0x1B490819e040562a5fb40CD64B1c70D4419c38d1",
+     "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969",
+     "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC",
+     "0x5e880d85a70De78dDEf86236d57c42e73F560615"
+    ],
+    "validator_votes_hash": [
+     "0xf1728daf51f25abbbfb74f41d78cc5ad5e2f992c6a3771bd3955d0e19715ae60",
+     "0x722474c496da39454b28f2b46ae9c5e1dffab5ae57ee5dbec1ab513f639ddb52",
+     "0x099d65836eaa9d9ecbd9544a4d9587215cca176c29524e700ab54f039846c27c",
+     "0xe1a3b5dce50c370fd24e23d2b4db14f22cac5e7097978bc2af569dff94202731",
+     "0xad735e19996e4f834912c31451cc46e173485ae388de55e7154f459db9952fe4"
+    ],
+    "validator_votes": [
+     1,
+     3,
+     3,
+     1,
+     1
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "IDLE",
+     "IDLE",
+     "AGREE",
+     "AGREE"
+    ]
+   }
+  },
+  "record": {
+   "id": "QC-000005",
+   "quote": "It's very reckless of him to let it go this far",
+   "person": "Timothy O'Brien",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "site": "www.npr.org",
+   "by": "0x862780f1ae65cd4afb94d8a96b8e1dcc1ac01b66",
+   "at": "2026-12-19T19:07:48.842626Z",
+   "verdict": "NO",
+   "code": "NOT_ON_PAGE",
+   "reason": "These exact words (letter for letter) are not on this page.",
+   "passage": "",
+   "page_hash": "c4cb465f179227181527ff4bb79fd173fbd9e4936568b91295a2062abaaf698a",
+   "times_found": 0,
+   "review": null,
+   "version": "0.1.0"
+  }
+ },
+ {
+  "id": "s6",
+  "want": "refused",
+  "quote": "It's very reckless of him ... this far",
+  "person": "Timothy O'Brien",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+  "tx": "0x6929018f94fefb88ecf45755ef7c43c8b7f148d6039406474585eef6251dff81",
+  "send_error": null,
+  "status": "ACCEPTED",
+  "execution": "ERROR",
+  "result": "quote: no \"...\": send one continuous run of words",
+  "votes": {
+   "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+   "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+   "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+   "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+   "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
+  "rounds": {
+   "num_of_initial_validators": 5,
+   "rotation_count": 0,
+   "leader_only": false,
+   "appealed": false,
+   "config_rotation_rounds": 3,
+   "last_round": {
+    "round": "0",
+    "leader_index": "0",
+    "votes_committed": "5",
+    "votes_revealed": "5",
+    "appeal_bond": "0",
+    "rotations_left": "3",
+    "result": 1,
+    "round_validators": [
+     "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F",
+     "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC",
+     "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888",
+     "0x22Eda431B7fBC1216baE3b077a78c973a8719c58",
+     "0xee46B9Dc4c860149B1d140840284e5374854e746"
+    ],
+    "validator_votes_hash": [
+     "0xc15a562666fd9c280facbda882b38af172283bb92e04f4447aa0c8348aec4fe1",
+     "0x6976b74fef8dc1cbf39ce47f2733d6218aa5d13f7d4e655bcf88f9d74b0e0a46",
+     "0xee9ba6979a66f7d44ee38313bfeae1ebb638c3e204e122af3719738299bf8d72",
+     "0x9bc474d766f21c33dc8bc017016a314efa3614c3eee561002bbbe781053e8c1c",
+     "0xb3efe4565413849cdcbb1bd88db8b3cb0f59fe33bcbd8623b49b03a8318c512e"
+    ],
+    "validator_votes": [
+     2,
+     2,
+     3,
+     2,
+     3
+    ],
+    "validator_votes_name": [
+     "AGREE",
+     "AGREE",
+     "IDLE",
+     "AGREE",
+     "IDLE"
+    ]
+   }
+  }
+ }
+]
